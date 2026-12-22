@@ -817,6 +817,24 @@
     "sellDate": null,
     "buySource": "retail",
     "notes": "eb"
+  },
+  {
+    "item": "Unova Heavy Hitters Collection",
+    "buyPrice": 130,
+    "sellPrice": null,
+    "buyDate": "22/12/26",
+    "sellDate": null,
+    "buySource": "retail",
+    "notes": "jbhifi"
+  },
+  {
+    "item": "Ascended Heroes ETB",
+    "buyPrice": 110,
+    "sellPrice": null,
+    "buyDate": "22/12/26",
+    "sellDate": null,
+    "buySource": "retail",
+    "notes": "eb"
   }
   
 ]
